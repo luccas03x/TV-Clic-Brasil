@@ -62,7 +62,3 @@ Olhando para este código alguns anos depois, eu mudaria:
 | Gustavo Henrique | Programação |
 | Luccas Alberto | Programação |
 | Marco Aurélio | Design |
-git clone https://github.com/luccas03x/TV-Clic-Brasil.git
-cd TV-Clic-Brasil
-# abra o index.html no navegador
-```
